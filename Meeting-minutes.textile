@@ -1,0 +1,52 @@
+8/25/2020
+
+Sections:
+Budget +++++++
+ToDos (tree-based) +++++
+Investments (Stock, External Stock APIs) +++
+Car +++
+TV-Show / Movie tracking (trakt.com, epguide) ++
+RSSReader (feeds, youtube) +
+Bookmarks +
+ShoppingList +
+CookBook +
+RealestateManager +
+Notes (like google keep)
+Diary
+PhoneBook
+Mindmap/Mindnote
+Smart Home integration (Marci)
+
+
+nameTheApp:
+- LifeManager
+
+
+GitHub
+- Wiki
+- ZenHub
+- contributors
+
+
+
+General aspects:
+- Template for small apps (custom field on the user end)(application groups on the similar structure)
+- Shortcuts / Hotkeys
+- Export and import (whole database or section based, json, xls)
+- User management, also password protection for each and every application
+- No file uploads, no images, no pdf attachments, this is a text based application
+  - for Investments and RealestateManager would be nice to handle contracts, etc.
+- Themeable design
+- Multilanguage application
+- CrossApp functionalities, like saving from rss item to bookmarks, etc
+- Desktop or mobile? both: going with responsive design to manage one codebase
+- 24/7 running hosting: for RSS continous update
+- Cloud backup - dropbox/gdrive/etc
+- notifications
+- send to mail right mouse click
+
+
+Stack
+- MEAN? SQL or noSQL (Pepe, Jorgi, Peti)?
+- Angular, RXJS, Angular Material
+- Docker (?)
