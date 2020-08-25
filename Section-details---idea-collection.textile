@@ -1,0 +1,48 @@
+Budget +++++++
+- it would be great, if..
+
+
+ToDos (tree-based) +++++
+- it would be great, if..
+
+
+Investments (Stock, External Stock APIs) +++
+- it would be great, if..
+
+
+Car +++
+- it would be great, if..
+
+
+TV-Show / Movie tracking (trakt.com, epguide) ++
+
+
+RSSReader (feeds, youtube) +
+
+
+Bookmarks +
+
+
+ShoppingList +
+
+
+CookBook +
+
+
+RealestateManager +
+
+
+Notes (like google keep)
+
+
+Diary
+
+
+PhoneBook
+
+
+Mindmap/Mindnote
+
+
+Smart Home integration (Marci)
+
