@@ -1,3 +1,36 @@
+9/25/2020
+
+feature ideas
+User - login only, no registration; password for each section (settings)
+layout - left side menu
+budget - spending limit warning
+budget - wiring other sections, eg. car repairment payment autobooked into budget? not auto booking
+notes - sharing? no - personal focus
+todos - status tracking? not now
+cookbook - shoping list - not auto wire, but with wizard you can put it into a shopping list
+error reporting for the user - db is down, etc
+
+architecture
+lazy couple? sections as entities? - before that platform decision
+platform - raspberry vs amazon? DECISION - pricing? --> AMAZON
+top to bottom design - layout and behaviour first
+angular v10? why not? it's decided
+ 
+
+Angular Material - other ui framework?? ---> check extending options, modul extension/rewrite --> let's go with this one
+simpledb - with time, later, now with something, that we know and don't have to learn from scratch
+SQL or NoSQL? NoSQL is the answer for now, if we see a real need for SQL we switch
+testing? yes please of course
+
+next step:
+- ticket creation in github
+- discovery - technologies (MEAN), Amazon, best practicies
+- create base of app, authentication + dev environment (+Amazon)
+- app base: FE + BE communication, running on cloud, database
+- github repo and workflow agreement + setup ==> environments??
+
+
+=======================================
 8/25/2020
 
 Sections:
