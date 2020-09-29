@@ -1,0 +1,21 @@
+Envs:
+  - dev(also the local),
+  - test(hosted somewhere @Amazon),
+  - prod(hosted by everyone itself)
+
+Branches:
+  - dev(local development, mocking),
+  - test(BE+FE together work),
+  - master(prod),
+  - feature branches,
+  - long feature branches (can have sub feature branches),
+  - hotfix branches,
+
+Flow:
+  - dev -> test -> master
+  - hotfix can be started from master or test, those branches has to be merged back to lower levels.
+  - feature branch has to go into dev as squash-and-merge
+
+Coding style/guidelines
+  https://angular.io/guide/styleguide
+  https://google.github.io/styleguide/jsguide.html
