@@ -17,5 +17,5 @@ Flow:
   - feature branch has to go into dev as squash-and-merge
 
 Coding style/guidelines
-  https://angular.io/guide/styleguide
-  https://google.github.io/styleguide/jsguide.html
+  - https://angular.io/guide/styleguide
+  - https://google.github.io/styleguide/jsguide.html
