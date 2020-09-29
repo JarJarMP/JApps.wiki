@@ -19,3 +19,4 @@ Flow:
 Coding style/guidelines
   - https://angular.io/guide/styleguide
   - https://google.github.io/styleguide/jsguide.html
+  - https://semver.org/
