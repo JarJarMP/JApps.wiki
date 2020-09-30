@@ -41,7 +41,7 @@ Notes
 - ??? (like google keep)
 
 Diary
-- ???
+- multiple books to handle
 
 PhoneBook
 - ???
