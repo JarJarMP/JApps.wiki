@@ -1,3 +1,18 @@
+10/16/2020
+
+Agreed on:
+AWS EC2
+MEAN stack
+Docker usage - from the beginning or later?
+
+Testing?
+frameworks/envs to run tests?
+automated testing? premerge hook in Github
+unit testing?
+integration testing? API testing (target <1sec)
+end-to-end testing?
+
+=======================================
 9/29/2020
 
 Envs:
