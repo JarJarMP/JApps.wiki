@@ -1,3 +1,8 @@
+Methodology:
+  - using Docker, ubuntu linux as base
+  - Angular as base framework
+  - testing: Angular's default Karma and Jasmine + Protractor
+
 Envs:
   - dev(also the local),
   - test(hosted somewhere @Amazon),
