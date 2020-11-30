@@ -16,14 +16,14 @@ next step
 
 Meetings - more frequent, push a little bit faster
 
-
+===========
 11/6/2020
 For Dockerization
 JAPPS - https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html
 
 
+===========
 10/16/2020
-
 Agreed on:
 AWS EC2
 MEAN stack
