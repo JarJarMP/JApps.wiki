@@ -1,3 +1,22 @@
+11/27/2020
+- switching to multiuser from single user
+- items can be shared or private. also read/write acces
+- small apps have a setting - content is private or public by default
+- concurrency --> pessimistic --> lock as soon as someone opens for editing
+- data/document can be shared with other users, no user groups, just user list as access people list
+- factory pattern - for processing and using the SmallAppTemplate || and/or decorator pattern
+
+SmallAppTemplate
+- https://github.com/Netflix/Hystrix
+
+next step
+- reading/discovery: nosql and sql data design patters
+- more specific SmallApp definition/description
+- docker or no docker, das ist hier die Frage
+
+Meetings - more frequent, push a little bit faster
+
+
 11/6/2020
 For Dockerization
 JAPPS - https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html
