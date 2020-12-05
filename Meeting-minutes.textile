@@ -1,3 +1,25 @@
+12/1/2020
+docker for testing - git beforepush hook - run the test in a docker container -> separate docker image?
+docker for (local) development - in docker container??
+docker for test env - no. files will be copied
+
+git hook - merge from dev to test --> TEST: npm i, copy all the files, no docker stuff, start
+
+drawbacks of local development compared to docker: platformdependency -> use minimal amount of npm packages, rather write your own instead of pulling in a new package
+
+FINAL DECISION: docker - no thank you, not this time.
+REASON (heaviest): huge image sizes, which is a problem for hosting on this scale
+
+next steps
+- small app feature list: budget, todo
+- small app design concepts
+- responsive design vs native mobile app
+
+reading
+https://www.geeksforgeeks.org/nosql-data-architecture-patterns/
+https://livebook.manning.com/book/making-sense-of-nosql/chapter-4/8
+
+===
 11/27/2020
 - switching to multiuser from single user
 - items can be shared or private. also read/write acces
