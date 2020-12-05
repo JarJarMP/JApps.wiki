@@ -1,6 +1,6 @@
 Methodology:
-  - using Docker, ubuntu linux as base
-  - images: FE, BE, DB
+  - ~~using Docker, ubuntu linux as base~~
+  - ~~images: FE, BE, DB~~
   - Angular as base framework
   - testing: Angular's default Karma and Jasmine + Protractor
 
