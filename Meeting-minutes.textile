@@ -1,3 +1,33 @@
+12/8/2020
+Budget
+- reaccuring incomes/expenses
+ 
+Investments
+- Data flow from Investments to Budget and back (?)
+ 
+Shopping List
+- Categories - predefined vs editable ?
+- Drag and drop in lists
+- two list: list of lists, list of items
+- Saving to Budget: when cleaning the list, when deleting the list
+- Cleaning the list: delete checked ones, keep unchecked ones
+ 
+Recepie Book
+- Make a shopping list button
+ 
+Mind Map
+<< freeze small app >>
+ 
+Phone Book
+- way to go, easy to implement as first Small App
+ 
+Generic:
+- Gateways between modules: Budet-Investment, Budget-Shopping list
+- Wizards: the gateways between two SmallApps or even inside one SmallApp --> multistep popups
+- technical: ngStore - user failure protection
+
+
+================
 12/1/2020
 docker for testing - git beforepush hook - run the test in a docker container -> separate docker image?
 docker for (local) development - in docker container??
@@ -19,7 +49,7 @@ reading
 https://www.geeksforgeeks.org/nosql-data-architecture-patterns/
 https://livebook.manning.com/book/making-sense-of-nosql/chapter-4/8
 
-===
+=========
 11/27/2020
 - switching to multiuser from single user
 - items can be shared or private. also read/write acces
