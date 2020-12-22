@@ -1,3 +1,18 @@
+================
+12/16/2020
+UML diagram - later if we see a benefit
+
+Next step
+- One sheet for all feature description (first col - feature, second and above - small app)
+  fill out with the descriptive information about small apps
+
+Reading
+- https://ngrx.io/
+- https://medium.com/bb-tutorials-and-thoughts/using-ngrx-effects-to-make-api-calls-in-angular-apps-7b5db74f505b
+- https://medium.com/angular-in-depth/handle-api-call-state-nicely-445ab37cc9f8
+
+
+================
 12/8/2020
 Budget
 - reaccuring incomes/expenses
