@@ -1,3 +1,7 @@
+Architecture:
+  - building our BE based on this approach (https://github.com/JarJarMP/nodejs-clean-architecture-app)
+  - buildin our FE based on: TBD
+
 Methodology:
   - ~~using Docker, ubuntu linux as base~~
   - ~~images: FE, BE, DB~~
