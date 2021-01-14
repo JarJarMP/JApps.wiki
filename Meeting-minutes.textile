@@ -1,4 +1,14 @@
 ================
+1/13/2021
+
+NGRX decision: yes please, we will use it
+
+architecture notes:
+- components for sections/smallapps
+- use Utils for common functions (like archive)
+- https://ngrx.io/guide/store/why
+
+================
 1/8/2021
 BE architecture - accepted
 FE architecture - think it through, do we need NGRX? Angular basic approach for folder structure + store(?)
