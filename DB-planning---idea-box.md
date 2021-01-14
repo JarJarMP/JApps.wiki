@@ -1,5 +1,5 @@
 1/13 planning session result:
-PhoneBooks
+- PhoneBooks
   - id: uniqe-id
   - name: string
   - users
@@ -15,7 +15,7 @@ PhoneBooks
       - email: string
       - deleted: date --> additional view
       - favourite: boolean --> additional view
-UserProfiles
+- UserProfiles
   - user
     - name [Pisti || Mari || Gizi] (uniqe)
     - pw
