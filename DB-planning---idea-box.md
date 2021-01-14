@@ -25,7 +25,7 @@
   - phoneBook
     - layout // [grid, list]
 
-====================================
+====================================  
 Reading material
 https://www.geeksforgeeks.org/nosql-data-architecture-patterns/
 https://livebook.manning.com/book/making-sense-of-nosql/chapter-4/8
