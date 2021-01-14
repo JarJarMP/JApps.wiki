@@ -1,3 +1,31 @@
+1/13 planning session result:
+PhoneBooks
+  id: uniqe-id
+  name: string
+  users
+    viewer // [Pisti, Mari, Gizi]
+    editor // [Pisti, Mari, Gizi]
+    creator // [Pisti || Mari || Gizi] not editable info
+  items
+    item
+      id: uniqe-id
+      name: string
+      description: string
+      phone: string
+      email: string
+      deleted: date --> additional view
+      favourite: boolean --> additional view
+UserProfiles
+  user
+    name [Pisti || Mari || Gizi] (uniqe)
+    pw
+  application
+    theme // [light, dark]
+    language // [en || hu || in || tr || de || fr || es || it || hr || ..]
+  phoneBook
+    layout // [grid, list]
+
+====================================
 Reading material
 https://www.geeksforgeeks.org/nosql-data-architecture-patterns/
 https://livebook.manning.com/book/making-sense-of-nosql/chapter-4/8
@@ -6,10 +34,10 @@ https://livebook.manning.com/book/making-sense-of-nosql/chapter-4/8
 ====
 Jorgi concept for Notes 12/4/2020:
   - users_viewer // [Pisti, Mari, Gizi]
+    - to be added
   - users_editor // [Pisti, Mari, Gizi]
   - search
     - general search function
-    - to be added
   - items
     - item
       - users_viewer // [Pisti, Mari, Gizi]
