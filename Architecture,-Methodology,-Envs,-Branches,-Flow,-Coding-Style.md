@@ -1,6 +1,6 @@
 Architecture:
   - building our BE based on this approach (https://github.com/JarJarMP/nodejs-clean-architecture-app)
-  - buildin our FE based on Angular's recommendation with NRGX (https://ngrx.io/guide/store/why, https://levelup.gitconnected.com/angular-ngrx-a-clean-and-clear-introduction-4ed61c89c1fc#:~:text=Single%20source%20of%20truth,tree%20within%20a%20single%20store
+  - buildin our FE based on Angular's recommendation with NRGX (https://ngrx.io/guide/store/why, https://levelup.gitconnected.com/angular-ngrx-a-clean-and-clear-introduction-4ed61c89c1fc#:~:text=Single%20source%20of%20truth,tree%20within%20a%20single%20store,
 https://blog.angular-university.io/angular-ngrx-store-and-effects-crash-course/)
 
 Methodology:
