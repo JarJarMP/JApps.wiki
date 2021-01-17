@@ -1,4 +1,4 @@
-1/13 planning session result:
+Last planning session's result:
 - PhoneBooks
   - id: uniqe-id
   - name: string
@@ -15,6 +15,24 @@
       - email: string
       - deleted: date --> additional view
       - favourite: boolean --> additional view
+      - lockedForEditing: string: user.name || null
+- Notes
+  - users
+    - viewer // [Pisti, Mari, Gizi]
+    - editor // [Pisti, Mari, Gizi]
+    - creator // [Pisti || Mari || Gizi] not editable info
+  - item
+    - id: uniqe-id
+    - title: string // optional if not filled, first line is displayed (maybe chopped)
+    - content: html editor - formatted text - mini rich text editor
+    - tags: [apple, banana, ..]
+    - pinned: boolean
+    - archived: date --> additional view
+    - deleted: date --> additional view
+    - lockedForEditing: string: user.name || null
+    - lastModifiedDate: date
+    - lastModifiedBy: string: user.name
+    - dragndropOrder: number // auto increase
 - UserProfiles
   - user
     - name [Pisti || Mari || Gizi] (uniqe)
@@ -22,17 +40,18 @@
   - application
     - theme // [light, dark]
     - language // [en || hu || in || tr || de || fr || es || it || hr || ..]
-  - phoneBook
-    - layout // [grid, list]
+  - layout
+    - phonebook // [grid, list]
+    - notes // [row, grid, list, asymmetricGridRowColumn, leftsidelistwithrightsideditor etc]
 
 ====================================  
-Reading material
-https://www.geeksforgeeks.org/nosql-data-architecture-patterns/
-https://livebook.manning.com/book/making-sense-of-nosql/chapter-4/8
+Reading material  
+https://www.geeksforgeeks.org/nosql-data-architecture-patterns/  
+https://livebook.manning.com/book/making-sense-of-nosql/chapter-4/8  
 
 
-====
-Jorgi concept for Notes 12/4/2020:
+====  
+Jorgi concept for Notes 12/4/2020:  
   - users_viewer // [Pisti, Mari, Gizi]
     - to be added
   - users_editor // [Pisti, Mari, Gizi]
@@ -91,7 +110,7 @@ Jorgi concept for Notes 12/4/2020:
 
 
 
-======
+======  
 User
   - id
   - name
