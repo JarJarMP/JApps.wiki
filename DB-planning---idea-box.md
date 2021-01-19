@@ -1,81 +1,81 @@
-PhoneBooks  
-  id: uniqe-id  
-  name: string  
-  users  
-    viewer // [Pisti, Mari, Gizi]  
-    editor // [Pisti, Mari, Gizi]  
-    creator // [Pisti || Mari || Gizi] not editable info  
-  items  
-    item  
-      id: uniqe-id  
-      name: string  
-      description: string  
-      phone: string  
-      email: string  
-      deleted: date --> additional view  
-      favourite: boolean --> additional view  
-      lockedForEditing: string: user.name || null  
-Notes  
-  users  
-    viewer // [Pisti, Mari, Gizi]  
-    editor // [Pisti, Mari, Gizi]  
-    creator // [Pisti || Mari || Gizi] not editable info  
-  item  
-    id: uniqe-id  
-    title: string // optional if not filled, first line is displayed (maybe chopped)  
-    content: html editor - formatted text - mini rich text editor  
-    tags: [ tag-id-1, tag-id-2 ]  
-    pinned: boolean  
-    archived: date --> additional view  
-    deleted: date --> additional view  
-    lockedForEditing: string: user.name || null  
-    lastModifiedDate: date  
-    lastModifiedBy: string: user.name  
-    dragndropOrder: number // auto increase  
-Diary  
-  id: uniqe-id  
-  name: string  
-  users  
-    viewer // [Pisti, Mari, Gizi]  
-    editor // [Pisti, Mari, Gizi]  
-    creator // [Pisti || Mari || Gizi] not editable info  
-  items  
-    item  
-      id: date  
-      title: string // optional if not filled, first line is displayed (maybe chopped)  
-      content: html editor - formatted text - mini rich text editor  
-      tags: [ tag-id-1, tag-id-2 ]  
-      lockedForEditing: string: user.name || null  
-      lastModifiedDate: date  
-      lastModifiedBy: string: user.name  
-UserProfiles  
-  user  
-    name [Pisti || Mari || Gizi] (uniqe)  
-    pw  
-  application  
-    theme [light || dark || ..] // comes from config  
-    language [en || hu || in || tr || de || fr || es || it || hr || ..] // comes from config  
-  layouts  
-    phonebooks [grid || list] // comes from config  
-    notes [row || grid || list || asymmetricGridRowColumn || leftsidelistwithrightsideditor || ..] // comes from config  
-    diaries [single || multi ] // multi = the owner of the diaries can see all the entries from all their diaries for the selected time interval   
-  tags  
-    notes: [  
-      {  
-        id: uniqe-id,  
-        name: car,  
-        color: #222222  
-      },  
-      ..  
-    ]  
-    diaries: [  
-      {  
-        id: uniqe-id,  
-        name: running,  
-        color: #222222  
-      },  
-      ..  
-    ]  
+- PhoneBooks 
+  - id: uniqe-id 
+  - name: string 
+  - users 
+    - viewer // [Pisti, Mari, Gizi] 
+    - editor // [Pisti, Mari, Gizi] 
+    - creator // [Pisti || Mari || Gizi] not editable info 
+  - items 
+    - item 
+      - id: uniqe-id 
+      - name: string 
+      - description: string 
+      - phone: string 
+      - email: string 
+      - deleted: date --> additional view 
+      - favourite: boolean --> additional view 
+      - lockedForEditing: string: user.name || null 
+- Notes 
+  - users 
+    - viewer // [Pisti, Mari, Gizi] 
+    - editor // [Pisti, Mari, Gizi] 
+    - creator // [Pisti || Mari || Gizi] not editable info 
+  - item 
+    - id: uniqe-id 
+    - title: string // optional if not filled, first line is displayed (maybe chopped) 
+    - content: html editor - formatted text - mini rich text editor 
+    - tags: [ tag-id-1, tag-id-2 ] 
+    - pinned: boolean 
+    - archived: date --> additional view 
+    - deleted: date --> additional view 
+    - lockedForEditing: string: user.name || null 
+    - lastModifiedDate: date 
+    - lastModifiedBy: string: user.name 
+    - dragndropOrder: number // auto increase 
+- Diary 
+  - id: uniqe-id 
+  - name: string 
+  - users 
+    - viewer // [Pisti, Mari, Gizi] 
+    - editor // [Pisti, Mari, Gizi] 
+    - creator // [Pisti || Mari || Gizi] not editable info 
+  - items 
+    - item 
+      - id: date 
+      - title: string // optional if not filled, first line is displayed (maybe chopped) 
+      - content: html editor - formatted text - mini rich text editor 
+      - tags: [ tag-id-1, tag-id-2 ] 
+      - lockedForEditing: string: user.name || null 
+      - lastModifiedDate: date 
+      - lastModifiedBy: string: user.name 
+- UserProfiles 
+  - user 
+    - name [Pisti || Mari || Gizi] (uniqe) 
+    - pw 
+  - application 
+    - theme [light || dark || ..] // comes from config 
+    - language [en || hu || in || tr || de || fr || es || it || hr || ..] // comes from config 
+  - layouts 
+    - phonebooks [grid || list] // comes from config 
+    - notes [row || grid || list || asymmetricGridRowColumn || leftsidelistwithrightsideditor || ..] // comes from config 
+    - diaries [single || multi ] // multi = the owner of the diaries can see all the entries from all their diaries for the selected time interval  
+  - tags 
+    - notes: [ 
+      - { 
+        - id: uniqe-id, 
+        - name: car, 
+        - color: #222222 
+      - }, 
+      - .. 
+    - ] 
+    - diaries: [ 
+      - { 
+        - id: uniqe-id, 
+        - name: running, 
+        - color: #222222 
+      - }, 
+      - .. 
+    - ]  
 
 
 
