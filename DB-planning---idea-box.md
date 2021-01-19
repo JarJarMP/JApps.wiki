@@ -1,3 +1,5 @@
+======  
+Last planning session's (1/19/2021) result:  
 - PhoneBooks 
   - id: uniqe-id 
   - name: string 
@@ -76,56 +78,6 @@
       - }, 
       - .. 
     - ]  
-
-
-
-
-======  
-Last planning session's result:
-- PhoneBooks
-  - id: uniqe-id
-  - name: string
-  - users
-    - viewer // [Pisti, Mari, Gizi]
-    - editor // [Pisti, Mari, Gizi]
-    - creator // [Pisti || Mari || Gizi] not editable info
-  - items
-    - item
-      - id: uniqe-id
-      - name: string
-      - description: string
-      - phone: string
-      - email: string
-      - deleted: date --> additional view
-      - favourite: boolean --> additional view
-      - lockedForEditing: string: user.name || null
-- Notes
-  - users
-    - viewer // [Pisti, Mari, Gizi]
-    - editor // [Pisti, Mari, Gizi]
-    - creator // [Pisti || Mari || Gizi] not editable info
-  - item
-    - id: uniqe-id
-    - title: string // optional if not filled, first line is displayed (maybe chopped)
-    - content: html editor - formatted text - mini rich text editor
-    - tags: [apple, banana, ..]
-    - pinned: boolean
-    - archived: date --> additional view
-    - deleted: date --> additional view
-    - lockedForEditing: string: user.name || null
-    - lastModifiedDate: date
-    - lastModifiedBy: string: user.name
-    - dragndropOrder: number // auto increase
-- UserProfiles
-  - user
-    - name [Pisti || Mari || Gizi] (uniqe)
-    - pw
-  - application
-    - theme // [light, dark]
-    - language // [en || hu || in || tr || de || fr || es || it || hr || ..]
-  - layout
-    - phonebook // [grid, list]
-    - notes // [row, grid, list, asymmetricGridRowColumn, leftsidelistwithrightsideditor etc]
 
 ====================================  
 Reading material  
