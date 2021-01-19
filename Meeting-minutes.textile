@@ -1,4 +1,13 @@
-================
+================  
+1/19/2021
+- Lock removal logic
+- multidevice locking - desktop vs mobile
+- multitab handling? should be enabled
+- multidevice + multiuser ===> sucks?
+- autosave vs manuals save, both(?) --> vs locking
+
+
+================  
 1/13/2021
 
 NGRX decision: yes please, we will use it
