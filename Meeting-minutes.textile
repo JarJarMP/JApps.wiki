@@ -1,4 +1,10 @@
 ================  
+1/22/2021
+- semaphore topic for locking solution - server in memory solution, no need for storing in the db the lock info
+- https://www.npmjs.com/package/async-mutex
+- todo for next session: draw detailed screens with all possible scenarios, read about locking approaches
+
+================  
 1/19/2021
 - Lock removal logic
 - multidevice locking - desktop vs mobile
