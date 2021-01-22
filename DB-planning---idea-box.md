@@ -16,7 +16,6 @@ Last planning session's (1/19/2021) result:
       - email: string 
       - deleted: date --> additional view 
       - favourite: boolean --> additional view 
-      - lockedForEditing: string: user.name || null 
 - Notes 
   - users 
     - viewer // [Pisti, Mari, Gizi] 
@@ -30,7 +29,6 @@ Last planning session's (1/19/2021) result:
     - pinned: boolean 
     - archived: date --> additional view 
     - deleted: date --> additional view 
-    - lockedForEditing: string: user.name || null 
     - lastModifiedDate: date 
     - lastModifiedBy: string: user.name 
     - dragndropOrder: number // auto increase 
@@ -47,7 +45,6 @@ Last planning session's (1/19/2021) result:
       - title: string // optional if not filled, first line is displayed (maybe chopped) 
       - content: html editor - formatted text - mini rich text editor 
       - tags: [ tag-id-1, tag-id-2 ] 
-      - lockedForEditing: string: user.name || null 
       - lastModifiedDate: date 
       - lastModifiedBy: string: user.name 
 - UserProfiles 
@@ -58,7 +55,7 @@ Last planning session's (1/19/2021) result:
     - theme [light || dark || ..] // comes from config 
     - language [en || hu || in || tr || de || fr || es || it || hr || ..] // comes from config 
   - layouts 
-    - phonebooks [grid || list] // comes from config 
+    - phonebooks [grid || list abc || list fav+rest abc] // comes from config
     - notes [row || grid || list || asymmetricGridRowColumn || leftsidelistwithrightsideditor || ..] // comes from config 
     - diaries [single || multi ] // multi = the owner of the diaries can see all the entries from all their diaries for the selected time interval  
   - tags 
@@ -72,9 +69,10 @@ Last planning session's (1/19/2021) result:
     - ] 
     - diaries: [ 
       - { 
-        - id: uniqe-id, 
-        - name: running, 
-        - color: #222222 
+        - id: uniqe-id,
+        - diary-id: uniqe-id,
+        - name: running,
+        - color: #222222
       - }, 
       - .. 
     - ]  
